@@ -1,0 +1,9 @@
+/target/
+
+# Advent of Code puzzle inputs (often personalized)
+/inputs/*.txt
+
+# Local environment and editor files
+.env
+.DS_Store
+.vscode/
